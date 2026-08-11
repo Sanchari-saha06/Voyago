@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flights - Voyago</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Voyago</a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="flights.html" class="active">Flights</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="ai-planner.html">AI Planner</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button id="dark-mode-toggle" class="theme-toggle">🌙</button>
+                <a href="login.html" class="btn-secondary">Login</a>
+                <a href="register.html" class="btn-primary">Sign Up</a>
+            </div>
+            
+        </div>
+    </nav>
+
+    <!-- Flights Hero -->
+    <section class="flights-hero">
+        <div class="hero-content">
+            <h1>Book Flights</h1>
+            <p class="hero-subtitle">Find the best deals on flights worldwide</p>
+        </div>
+    </section>
+
+    <!-- Search Form -->
+    <section class="flights-search-section">
+        <div class="container">
+            <div class="search-panel">
+                <form id="flight-search-form">
+                    <div class="flight-search-grid">
+                        <div class="search-input">
+                            <label>From</label>
+                            <input type="text" placeholder="New York (JFK)">
+                        </div>
+                        <div class="search-input">
+                            <label>To</label>
+                            <input type="text" placeholder="Paris (CDG)">
+                        </div>
+                        <div class="search-input">
+                            <label>Departure Date</label>
+                            <input type="date">
+                        </div>
+                        <div class="search-input">
+                            <label>Return Date</label>
+                            <input type="date">
+                        </div>
+                        <div class="search-input">
+                            <label>Travelers</label>
+                            <input type="number" value="1" min="1">
+                        </div>
+                        <div class="search-input">
+                            <label>Class</label>
+                            <select>
+                                <option>Economy</option>
+                                <option>Premium Economy</option>
+                                <option>Business</option>
+                                <option>First Class</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="search-btn">🔍 Search Flights</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Available Flights -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Available Flights</h2>
+            
+            <div class="destinations-grid">
+
+                <div class="card">
+                    <div class="card-content" style="padding: 2rem;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                            <div>
+                                <strong>NYC → PAR</strong><br>
+                                <small>12 Jun 2026 • 7h 45m</small>
+                            </div>
+                            <div style="text-align: right;">
+                                <span class="price" style="font-size: 1.8rem;">₹35,999</span>
+                            </div>
+                        </div>
+                        <p><strong>Air France • AF 123</strong></p>
+                        <p style="color: #94a3b8;">Economy • Non-stop</p>
+                        <a href="booking.html" class="btn-primary" style="margin-top: 1.5rem; display: inline-block;">Select Flight</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content" style="padding: 2rem;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                            <div>
+                                <strong>NYC → DUB</strong><br>
+                                <small>15 Jun 2026 • 11h 20m</small>
+                            </div>
+                            <div style="text-align: right;">
+                                <span class="price" style="font-size: 1.8rem;">₹56,999</span>
+                            </div>
+                        </div>
+                        <p><strong>Emirates • EK 456</strong></p>
+                        <p style="color: #94a3b8;">Economy • 1 Stop</p>
+                        <a href="booking.html" class="btn-primary" style="margin-top: 1.5rem; display: inline-block;">Select Flight</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content" style="padding: 2rem;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                            <div>
+                                <strong>LON → BKK</strong><br>
+                                <small>20 Jun 2026 • 12h 10m</small>
+                            </div>
+                            <div style="text-align: right;">
+                                <span class="price" style="font-size: 1.8rem;">₹49,499</span>
+                            </div>
+                        </div>
+                        <p><strong>British Airways • BA 789</strong></p>
+                        <p style="color: #94a3b8;">Economy • Non-stop</p>
+                        <a href="booking.html" class="btn-primary" style="margin-top: 1.5rem; display: inline-block;">Select Flight</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Voyago</h3>
+                <p>Premium travel experiences crafted with passion.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="flights.html">Flights</a></li>
+                    <li><a href="hotels.html">Hotels</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                        Facebook
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-x-twitter"></i>
+                        Twitter
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                        Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Voyago. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

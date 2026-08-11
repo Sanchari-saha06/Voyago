@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyago - Discover the World</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Voyago</a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="flights.html">Flights</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="ai-planner.html">AI Planner</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button id="dark-mode-toggle" class="theme-toggle">🌙</button>
+                <a href="login.html" class="btn-secondary">Login</a>
+                <a href="register.html" class="btn-primary">Sign Up</a>
+            </div>
+            
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover the World</h1>
+            <p class="hero-subtitle">Curated journeys. Unforgettable memories. Premium travel experiences await.</p>
+            <div class="cta-buttons">
+                <a href="packages.html" class="btn-primary">Explore Packages</a>
+                <a href="destinations.html" class="btn-secondary">Browse Destinations</a>
+            </div>
+        </div>
+
+        <!-- Search Panel -->
+        <div class="search-panel">
+            <form id="search-form">
+                <div class="search-grid">
+                    <div class="search-input">
+                        <label>From</label>
+                        <input type="text" placeholder="New York">
+                    </div>
+                    <div class="search-input">
+                        <label>To</label>
+                        <input type="text" placeholder="Paris">
+                    </div>
+                    <div class="search-input">
+                        <label>Departure</label>
+                        <input type="date">
+                    </div>
+                    <div class="search-input">
+                        <label>Travelers</label>
+                        <input type="number" value="1" min="1">
+                    </div>
+                </div>
+                <button type="submit" class="search-btn">🔍 Search Trips</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+<section class="section" id="destinations">
+    <div class="container">
+        <h2 class="section-title">Popular Destinations</h2>
+
+        <div class="destinations-grid">
+
+            <!-- Paris -->
+            <div class="card">
+                <img id="home-paris-img" alt="Paris">
+                <div class="card-content">
+                    <h3>Paris, France</h3>
+                    <p class="rating">⭐ 4.9 (2.4k)</p>
+                    <p>City of Lights & Romance</p>
+                    <a href="destinations.html" class="btn-primary">Explore →</a>
+                </div>
+            </div>
+
+            <!-- Bali -->
+            <div class="card">
+                <img id="home-bali-img" alt="Bali">
+                <div class="card-content">
+                    <h3>Bali, Indonesia</h3>
+                    <p class="rating">⭐ 4.8 (3.1k)</p>
+                    <p>Tropical Paradise</p>
+                    <a href="destinations.html" class="btn-primary">Explore →</a>
+                </div>
+            </div>
+
+            <!-- Dubai -->
+            <div class="card">
+                <img id="home-dubai-img" alt="Dubai">
+                <div class="card-content">
+                    <h3>Dubai, UAE</h3>
+                    <p class="rating">⭐ 4.7 (1.9k)</p>
+                    <p>City of Wonders</p>
+                    <a href="destinations.html" class="btn-primary">Explore →</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Featured Packages -->
+    <section class="section section-alt" id="packages">
+        <div class="container">
+            <h2 class="section-title">Featured Packages</h2>
+            <div class="destinations-grid">
+                <div class="card">
+                    <img id="package-europe" alt="Europe">
+
+                    <div class="card-content">
+                        <h3>Grand Europe Tour</h3>
+                        <p>12 Days • 8 Countries</p>
+                        <p class="price"><strong>₹2,39,999</strong> / person</p>
+                        <a href="booking.html" class="btn-primary">Book Now</a>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <img id="package-maldives" alt="Maldives">
+
+                    <div class="card-content">
+                        <h3>Maldives Honeymoon</h3>
+                        <p>7 Days • All Inclusive</p>
+                        <p class="price"><strong>₹1,49,999</strong> / person</p>
+                        <a href="booking.html" class="btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Voyago?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">💰</div>
+                    <h3>Affordable Luxury</h3>
+                    <p>Best prices with premium service</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure Booking</h3>
+                    <p>Protected payments & data</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Global Destinations</h3>
+                    <p>Over 100 countries</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🛟</div>
+                    <h3>24/7 Support</h3>
+                    <p>Travel experts always ready</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">What Our Travelers Say</h2>
+            <div class="testimonial-grid">
+                <div class="card testimonial">
+                    <p>"The best travel experience of my life. Everything was perfectly organized!"</p>
+                    <div class="testimonial-author">
+                        <strong>Sarah Chen</strong><br>
+                        <small>Thailand • ⭐⭐⭐⭐⭐</small>
+                    </div>
+                </div>
+                <div class="card testimonial">
+                    <p>"Voyago made our honeymoon magical. Highly recommend!"</p>
+                    <div class="testimonial-author">
+                        <strong>Ahmed & Priya</strong><br>
+                        <small>Maldives • ⭐⭐⭐⭐⭐</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Voyago</h3>
+                <p>Premium travel experiences crafted with passion.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="flights.html">Flights</a></li>
+                    <li><a href="hotels.html">Hotels</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                        Facebook
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-x-twitter"></i>
+                        Twitter
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                        Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Voyago. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/pexels.js"></script>
+    <script src="js/packages.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

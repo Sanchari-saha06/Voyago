@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Voyago</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Voyago</a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html" class="active">Destinations</a></li>
+                <li><a href="flights.html">Flights</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="ai-planner.html">AI Planner</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button id="dark-mode-toggle" class="theme-toggle">🌙</button>
+                <a href="login.html" class="btn-secondary">Login</a>
+                <a href="register.html" class="btn-primary">Sign Up</a>
+            </div>
+            
+        </div>
+    </nav>
+
+    <!-- Destinations Hero -->
+<section class="destinations-hero">
+    <div class="hero-content">
+        <h1>All Destinations</h1>
+        <p class="hero-subtitle">
+            Discover amazing places around the world.
+        </p>
+    </div>
+</section>
+
+    <!-- Filters -->
+    <section class="section" style="padding:40px 0 20px;">
+        <div class="container">
+            <div class="search-panel-static">
+                <div class="search-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+                    <div class="search-input">
+                        <label>Search Destination</label>
+                        <input type="text" id="dest-search" placeholder="e.g. Paris, Bali...">
+                    </div>
+                    <div class="search-input">
+                        <label>Region</label>
+                        <select id="region-filter">
+                            <option value="">All Regions</option>
+                            <option value="Europe">Europe</option>
+                            <option value="Asia">Asia</option>
+                            <option value="Africa">Africa</option>
+                            <option value="Americas">Americas</option>
+                        </select>
+                    </div>
+                    <div class="search-input">
+                        <label>Budget</label>
+                        <select>
+                            <option value="">Any Budget</option>
+                            <option value="low">₹0 - ₹50,000</option>
+                            <option value="mid">₹50,000 - ₹1,00,000</option>
+                            <option value="high">₹1,00,000+</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Grid -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">All Destinations</h2>
+            <div class="destinations-grid" id="destinations-grid">
+                <!-- Cards will be populated by JS or manually -->
+                
+                <!-- <div class="card">
+                    <img src="https://source.unsplash.com/random/600x400/?paris" alt="Paris">
+                    <div class="card-content">
+                        <span class="rating">⭐ 4.9</span>
+                        <h3>Paris, France</h3>
+                        <p>Europe • City of Love</p>
+                        <p class="price">From <strong>$899</strong></p>
+                        <a href="booking.html" class="btn-primary">View Details</a>
+                    </div>
+                </div> -->
+
+                <!-- <div class="card">
+                    <img src="https://source.unsplash.com/random/600x400/?bali" alt="Bali">
+                    <div class="card-content">
+                        <span class="rating">⭐ 4.8</span>
+                        <h3>Bali, Indonesia</h3>
+                        <p>Asia • Tropical Paradise</p>
+                        <p class="price">From <strong>$699</strong></p>
+                        <a href="booking.html" class="btn-primary">View Details</a>
+                    </div>
+                </div> -->
+
+                <!-- <div class="card">
+                    <img src="https://source.unsplash.com/random/600x400/?dubai" alt="Dubai">
+                    <div class="card-content">
+                        <span class="rating">⭐ 4.7</span>
+                        <h3>Dubai, UAE</h3>
+                        <p>Middle East • Modern Wonder</p>
+                        <p class="price">From <strong>$1,299</strong></p>
+                        <a href="booking.html" class="btn-primary">View Details</a>
+                    </div>
+                </div> -->
+
+                <!-- <div class="card">
+                    <img src="https://source.unsplash.com/random/600x400/?tokyo" alt="Tokyo">
+                    <div class="card-content">
+                        <span class="rating">⭐ 4.9</span>
+                        <h3>Tokyo, Japan</h3>
+                        <p>Asia • Futuristic City</p>
+                        <p class="price">From <strong>$1,099</strong></p>
+                        <a href="booking.html" class="btn-primary">View Details</a>
+                    </div>
+                </div> -->
+
+                <!-- <div class="card">
+                    <img src="https://source.unsplash.com/random/600x400/?rome" alt="Rome">
+                    <div class="card-content">
+                        <span class="rating">⭐ 4.8</span>
+                        <h3>Rome, Italy</h3>
+                        <p>Europe • Eternal City</p>
+                        <p class="price">From <strong>$799</strong></p>
+                        <a href="booking.html" class="btn-primary">View Details</a>
+                    </div>
+                </div> -->
+
+                <!-- <div class="card">
+                    <img src="https://source.unsplash.com/random/600x400/?newyork" alt="New York">
+                    <div class="card-content">
+                        <span class="rating">⭐ 4.6</span>
+                        <h3>New York, USA</h3>
+                        <p>Americas • The Big Apple</p>
+                        <p class="price">From <strong>$1,199</strong></p>
+                        <a href="booking.html" class="btn-primary">View Details</a>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Voyago</h3>
+                <p>Premium travel experiences crafted with passion.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="destinations.html" class="active">Destinations</a></li>
+                    <li><a href="flights.html">Flights</a></li>
+                    <li><a href="hotels.html">Hotels</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                        Facebook
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-x-twitter"></i>
+                        Twitter
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                        Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Voyago. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/destinations.js"></script>
+    <script src="js/pexels.js"></script>
+    <script src="js/wikipedia.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

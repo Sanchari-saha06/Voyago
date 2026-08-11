@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Voyago</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Voyago</a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="flights.html">Flights</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="ai-planner.html">AI Planner</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button id="dark-mode-toggle" class="theme-toggle">🌙</button>
+                <a href="login.html" class="btn-secondary">Login</a>
+                <a href="register.html" class="btn-primary">Sign Up</a>
+            </div>
+            
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="section" style="padding: 130px 0 30px;">
+        <div class="container" style="text-align: center;">
+            <h1 style="font-size: 3.8rem; margin-bottom: 0.8rem;">
+                Get in Touch
+            </h1>
+
+            <p class="hero-subtitle" style="margin-bottom: 0;">
+                We're here to help plan your perfect journey
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+
+                <!-- Contact Form -->
+                <div class="card" style="padding: 3rem;">
+                    <h2 style="margin-bottom: 2rem;">Send us a Message</h2>
+                    
+                    <form id="contact-form">
+                        <div class="search-grid" style="grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                            <div class="search-input">
+                                <label>First Name</label>
+                                <input type="text" placeholder="John" required>
+                            </div>
+                            <div class="search-input">
+                                <label>Last Name</label>
+                                <input type="text" placeholder="Doe" required>
+                            </div>
+                        </div>
+
+                        <div class="search-input" style="margin: 1.5rem 0;">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="you@example.com" required>
+                        </div>
+
+                        <div class="search-input" style="margin-bottom: 1.5rem;">
+                            <label>Subject</label>
+                            <input type="text" placeholder="Booking Inquiry, Partnership, etc." required>
+                        </div>
+
+                        <div class="search-input" style="margin-bottom: 2rem;">
+                            <label>Your Message</label>
+                            <textarea style="width: 100%; min-height: 180px; padding: 1rem; border-radius: 12px; background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.2);" placeholder="How can we help you today?" required></textarea>
+                        </div>
+
+                        <button type="submit" class="search-btn">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div style="padding: 1rem;">
+                    <h2 style="margin-bottom: 2rem;">Contact Information</h2>
+
+                    <div style="margin-bottom: 2.5rem;">
+                        <h3 style="color: var(--sky); margin-bottom: 1rem;">📍 Our Office</h3>
+                        <p>
+                            Voyago Travels Pvt. Ltd.<br>
+                            5th Floor, Infinity Benchmark<br>
+                            Sector V, Salt Lake City<br>
+                            Kolkata, West Bengal 700091<br>
+                            India
+                        </p>
+                    </div>
+
+                    <div style="margin-bottom: 2.5rem;">
+                        <h3 style="color: var(--sky); margin-bottom: 1rem;">📞 Call Us</h3>
+                        <p>
+                            +91 98765 43210<br>
+                            Toll Free: 1800-123-8642
+                        </p>
+                    </div>
+
+                    <div style="margin-bottom: 2.5rem;">
+                        <h3 style="color: var(--sky); margin-bottom: 1rem;">✉️ Email Us</h3>
+                        <p>
+                            hello@voyago.in<br>
+                            support@voyago.in
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 style="color: var(--sky); margin-bottom: 1rem;">🕒 Business Hours</h3>
+                        <p>
+                            Monday - Friday: 9:00 AM - 7:00 PM IST<br>
+                            Saturday: 10:00 AM - 5:00 PM IST<br>
+                            Sunday: Closed
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Voyago</h3>
+                <p>Premium travel experiences crafted with passion.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="flights.html">Flights</a></li>
+                    <li><a href="hotels.html">Hotels</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                        Facebook
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-x-twitter"></i>
+                        Twitter
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                        Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Voyago. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
